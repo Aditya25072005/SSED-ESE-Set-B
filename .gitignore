@@ -1,0 +1,29 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Node / Angular
+node_modules/
+frontend/dist/
+frontend/.angular/
+*.log
+npm-debug.log*
+
+# Java / Maven
+backend/target/
+*.jar
+*.war
+*.class
+
+# Terraform / local state
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
